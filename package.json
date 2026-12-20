@@ -1,0 +1,24 @@
+{
+  "name": "playwright_assertions",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "test": "playwright test",
+  "test:headed": "playwright test --headed",
+  "test:report": "playwright show-report",
+  "test:debug": "playwright test --debug",
+  "test:assertions": "playwright test assertions.spec.ts",
+  "test:soft": "playwright test softAssertions.spec.ts",
+  "test:poll": "playwright test expectPoll.spec.ts"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
